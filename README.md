@@ -1,0 +1,32 @@
+# PartyControl
+
+Let a friend you trust control your stream and your PC. It only works while you have it switched on.
+
+## [⬇ Download for Windows](https://github.com/Langdomthemaker/PartyControl/releases/latest/download/PartyControl-Setup.exe)
+
+Open the file when it's done. Windows will say **"Windows protected your PC"** because the app isn't signed. Click **More info**, then **Run anyway**.
+
+You both need the app.
+
+## If you're the streamer (set up once)
+
+1. In OBS, click **Tools → WebSocket Server Settings**. Tick **Enable WebSocket server** and click **Apply**. Click **Show Connect Info** and copy the password.
+2. In PartyControl, open **Get controlled** and click **Start setup**. Paste the password and click **Connect**.
+3. Click **Add it for me**, then **Next**.
+4. Click **Make my code** and send the code to your friend.
+5. Check that you both see the same 4 emojis, then click **Yes, same emojis**.
+
+**Every time after that:** pick what your friend can do and flip the big switch on.
+
+## If you're the friend
+
+1. Open **Control a friend**, click **I have a code** and type the code.
+2. Tell the streamer the 4 emojis you see.
+3. Click **Connect**.
+
+## Stay safe
+
+- **STOP** or **Ctrl+Shift+F12** kicks your friend out right away and puts your camera back to normal.
+- Control is always off when the app opens.
+- **Full control** means everything on your PC: files, browser and accounts you're logged in to. Only pick it for someone you really trust.
+- Only download PartyControl from this page.
