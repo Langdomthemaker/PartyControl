@@ -6,7 +6,9 @@ Let a friend you trust control your stream and your PC. It only works while you 
 
 Open the file when it's done. Windows will say **"Windows protected your PC"** because the app isn't signed. Click **More info**, then **Run anyway**.
 
-You both need the app.
+You both need the app. New versions download by themselves: when it says **Update ready**, click **Update now**.
+
+**Still on version 1.1.0?** Download it here one more time. After that it updates itself.
 
 ## If you're the streamer (set up once)
 
