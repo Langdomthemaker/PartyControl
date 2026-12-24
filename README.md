@@ -26,6 +26,11 @@ You both need the app. New versions download by themselves: when it says **Updat
 2. Tell the streamer the 4 emojis you see.
 3. Click **Connect**.
 
+## Game layouts and clips
+
+- **Layouts:** set the stream up for a game, click **+ Save layout** and name it, like "Clash". Next time it's one press.
+- **Record stream:** saves their Twitch stream with sound on your PC. Open **Record and clips** to cut it into clips and make them vertical for TikTok, Shorts or Reels.
+
 ## Stay safe
 
 - **STOP** or **Ctrl+Shift+F12** kicks your friend out right away and puts your camera back to normal.
