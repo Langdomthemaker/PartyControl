@@ -29,6 +29,9 @@ You both need the app. New versions download by themselves: when it says **Updat
 ## Game layouts and clips
 
 - **Layouts:** set the stream up for a game, click **+ Save layout** and name it, like "Clash". Next time it's one press.
+- **Crop:** click the camera or game, press **Crop** and pull a side in.
+- **Stream size:** **More → Stream size** makes the stream smaller, or tall for phones. Do it before going live.
+- **Record reminder:** the app tells you when your friend is live and you're not recording.
 - **Record stream:** saves their Twitch stream with sound on your PC. Open **Record and clips** to cut it into clips and make them vertical for TikTok, Shorts or Reels.
 
 ## Stay safe
