@@ -31,6 +31,9 @@ You both need the app. New versions download by themselves: when it says **Updat
 - **Layouts:** set the stream up for a game, click **+ Save layout** and name it, like "Clash". Next time it's one press.
 - **Crop:** click the camera or game, press **Crop** and pull a side in.
 - **Stream size:** **More → Stream size** makes the stream smaller, or tall for phones. Do it before going live.
+- **Clip that:** one button for both of you. It marks the moment, and the clips are made when the recording stops.
+- **Captions:** open a clip and press **Add captions**. It writes the words for you. The first time, it downloads a free 80 MB speech tool.
+- **Black flash:** a prank that flashes their screen black for 3 seconds. They have to turn it on first.
 - **Record reminder:** the app tells you when your friend is live and you're not recording.
 - **Record stream:** saves their Twitch stream with sound on your PC. Open **Record and clips** to cut it into clips and make them vertical for TikTok, Shorts or Reels.
 
