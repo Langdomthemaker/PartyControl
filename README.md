@@ -35,6 +35,8 @@ You both need the app. New versions download by themselves: when it says **Updat
 - **Captions:** open a clip and press **Add captions**. It writes the words for you. The first time, it downloads a free 80 MB speech tool.
 - **Black flash:** a prank that flashes their screen black for 3 seconds. They have to turn it on first.
 - **Record reminder:** the app tells you when your friend is live and you're not recording.
+- **Pre-stream / In game**: one click and everything glides into place. Pre-stream is a full-screen camera with chat in the corner. In game is a small camera in the top right with the sub goal and chat under it. The camera and the game have to be in the scene that's on.
+- **Text**: click it, click it again, and type right on the picture. Enter makes a new line. Font, colors, outline and background are under **Style**.
 - **Record stream:** saves their Twitch stream with sound on your PC. Open **Record and clips** to cut it into clips and make them vertical for TikTok, Shorts or Reels.
 
 ## Stay safe
